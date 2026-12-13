@@ -4,10 +4,12 @@ Multifactor regression analysis of US equity ETFs, the 25 Fama-French size/value
 
 ## Overview
 
-1. ETF baseline | How well do the models fit broad market ETFs (SPY, VTI, RSP, IWM)? | Feb 2004 to Dec 2024 |
-2. 25 size/value portfolios | Do the added factors explain returns beyond market beta? | Jan 2004 to Dec 2024 |
-3. Out-of-sample check | Are factor loadings stable over time? | Estimated 2004-2014, tested 2015-2024 |
-4. Active funds | How much of active fund returns is factor exposure versus alpha? | 15 active funds, SPY as control |
+| Part | Question | Data |
+|------|----------|------|
+| 1. ETF baseline | How well do the models fit broad market ETFs (SPY, VTI, RSP, IWM)? | Feb 2004 to Dec 2024 |
+| 2. 25 size/value portfolios | Do the added factors explain returns beyond market beta? | Jan 2004 to Dec 2024 |
+| 3. Out-of-sample check | Are factor loadings stable over time? | Estimated 2004-2014, tested 2015-2024 |
+| 4. Active funds | How much of active fund returns is factor exposure versus alpha? | 15 active funds, SPY as control |
 
 All regressions use Newey-West standard errors (3 lags). Regression diagnostics cover heteroskedasticity, serial correlation, multicollinearity, and normality.
 
