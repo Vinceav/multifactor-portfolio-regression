@@ -22,10 +22,10 @@ All regressions use Newey-West standard errors (3 lags). Regression diagnostics 
 
 ## Limitations
 
-- Parts of the fit are built in: SMB and HML are formed from the same sorts as the 25 portfolios.
+- Parts of the fit are built in: SMB and HML are built by ranking stocks on size and book-to-market, the same characteristics used to form the 25 portfolios.
 - Some alphas are probably noise (4 of 25 FF5 alphas are significant versus about 1 expected by chance), and no joint test was run.
 - Residuals show fat tails, so significance tests are approximate.
-- The fund sample has survivorship bias, which biases alphas upward
+- The fund sample has survivorship bias, which biases alphas upward.
 
 ## Data sources
 
