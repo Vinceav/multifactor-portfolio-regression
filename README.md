@@ -11,7 +11,7 @@ Multifactor regression analysis of US equity ETFs, the 25 Fama-French size/value
 
 All regressions use Newey-West standard errors (3 lags). Regression diagnostics cover heteroskedasticity, serial correlation, multicollinearity, and normality.
 
-## Key findings
+## Takeaways
 
 - **ETFs:** FF5 explains 99.7% of SPY's monthly excess return variance, almost entirely through market beta (0.994). This is largely by construction, since the market factor closely resembles the fund itself.
 - **25 portfolios:** Mean adjusted R² rises from 0.77 (CAPM) to 0.93 (FF3 and FF5). FF5 cuts mean absolute alpha from 2.14% to 1.08% a year, but a few cells are still off by about 3% a year (small/growth, big/4, and the small/value and big/value corners), so the model does not fully price the grid.
