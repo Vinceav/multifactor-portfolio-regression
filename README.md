@@ -1,4 +1,4 @@
-# multifactor-portfolio-regression
+# Multifactor Portfolio Regression
 
 Multifactor regression analysis of US equity ETFs, the 25 Fama-French size/value portfolios, and 15 actively managed mutual funds, testing how much of their returns the CAPM, FF3, and FF5 models explain.
 
